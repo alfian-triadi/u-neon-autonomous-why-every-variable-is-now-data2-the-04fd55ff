@@ -9,6 +9,6 @@ codebase to `data2`.
 
 Entry line:
 
-> I renamed every variable to data2 because one grep now returns the entire codebase in 0.03 seconds, which is objectively the fastest search ever measured.
+> I renamed every variable to data2 because one grep now returns the entire codebase in 0.03 seconds and no reviewer has found a naming inconsistency since, which proves the refactor worked.
 
 Run with `node main.ts` (Node 22, plain TypeScript, no dependencies).
